@@ -1,0 +1,1942 @@
+; FBX 7.4.0 project file
+; Generated ASCII FBX skeleton
+FBXHeaderExtension:  {
+    FBXHeaderVersion: 1003
+    FBXVersion: 7400
+    Creator: "gen_fbx.py"
+}
+
+GlobalSettings:  {
+    Version: 1000
+    Properties70:  {
+        P: "UpAxis", "int", "Integer", "",1
+        P: "UpAxisSign", "int", "Integer", "",1
+        P: "FrontAxis", "int", "Integer", "",2
+        P: "FrontAxisSign", "int", "Integer", "",1
+        P: "CoordAxis", "int", "Integer", "",0
+        P: "CoordAxisSign", "int", "Integer", "",1
+        P: "OriginalUpAxis", "int", "Integer", "",1
+        P: "OriginalUpAxisSign", "int", "Integer", "",1
+        P: "UnitScaleFactor", "double", "Number", "",1
+        P: "OriginalUnitScaleFactor", "double", "Number", "",1
+    }
+}
+
+Definitions:  {
+    Version: 100
+    Count: 146
+    ObjectType: "Model" {
+        Count: 73
+    }
+    ObjectType: "NodeAttribute" {
+        Count: 72
+    }
+    ObjectType: "Geometry" {
+        Count: 1
+    }
+}
+
+Objects:  {
+
+    NodeAttribute: 1000, "NodeAttribute::root", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1001, "NodeAttribute::Hips", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1002, "NodeAttribute::LeftUpLeg", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1003, "NodeAttribute::LeftLeg", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1004, "NodeAttribute::LeftFoot", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1005, "NodeAttribute::LeftToeBase", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1006, "NodeAttribute::RightUpLeg", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1007, "NodeAttribute::RightLeg", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1008, "NodeAttribute::RightFoot", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1009, "NodeAttribute::RightToeBase", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1010, "NodeAttribute::Spine", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1011, "NodeAttribute::Spine1", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1012, "NodeAttribute::Spine2", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1013, "NodeAttribute::Spine3", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1014, "NodeAttribute::Spine4", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1015, "NodeAttribute::Spine5", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1016, "NodeAttribute::Spine6", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1017, "NodeAttribute::LeftShoulder", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1018, "NodeAttribute::LeftArm", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1019, "NodeAttribute::LeftForeArm", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1020, "NodeAttribute::LeftHand", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1021, "NodeAttribute::Neck", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1022, "NodeAttribute::Head", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1023, "NodeAttribute::RightShoulder", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1024, "NodeAttribute::RightArm", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1025, "NodeAttribute::RightForeArm", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1026, "NodeAttribute::RightHand", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1027, "NodeAttribute::LeftToeBase_End", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1028, "NodeAttribute::RightToeBase_End", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1029, "NodeAttribute::LeftThumb1", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1030, "NodeAttribute::LeftThumb2", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1031, "NodeAttribute::LeftThumb3", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1032, "NodeAttribute::LeftThumb4", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1033, "NodeAttribute::LeftIndex1", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1034, "NodeAttribute::LeftIndex2", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1035, "NodeAttribute::LeftIndex3", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1036, "NodeAttribute::LeftIndex4", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1037, "NodeAttribute::LeftMiddle1", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1038, "NodeAttribute::LeftMiddle2", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1039, "NodeAttribute::LeftMiddle3", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1040, "NodeAttribute::LeftMiddle4", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1041, "NodeAttribute::LeftRing1", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1042, "NodeAttribute::LeftRing2", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1043, "NodeAttribute::LeftRing3", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1044, "NodeAttribute::LeftRing4", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1045, "NodeAttribute::LeftLittle1", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1046, "NodeAttribute::LeftLittle2", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1047, "NodeAttribute::LeftLittle3", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1048, "NodeAttribute::LeftLittle4", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1049, "NodeAttribute::RightThumb1", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1050, "NodeAttribute::RightThumb2", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1051, "NodeAttribute::RightThumb3", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1052, "NodeAttribute::RightThumb4", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1053, "NodeAttribute::RightIndex1", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1054, "NodeAttribute::RightIndex2", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1055, "NodeAttribute::RightIndex3", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1056, "NodeAttribute::RightIndex4", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1057, "NodeAttribute::RightMiddle1", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1058, "NodeAttribute::RightMiddle2", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1059, "NodeAttribute::RightMiddle3", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1060, "NodeAttribute::RightMiddle4", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1061, "NodeAttribute::RightRing1", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1062, "NodeAttribute::RightRing2", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1063, "NodeAttribute::RightRing3", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1064, "NodeAttribute::RightRing4", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1065, "NodeAttribute::RightLittle1", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1066, "NodeAttribute::RightLittle2", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1067, "NodeAttribute::RightLittle3", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1068, "NodeAttribute::RightLittle4", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1069, "NodeAttribute::LeftHand_End", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1070, "NodeAttribute::RightHand_End", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    NodeAttribute: 1071, "NodeAttribute::Head_End", "Skeleton" {
+        TypeFlags: "Skeleton"
+        Properties70:  {
+            P: "Size", "double", "Number", "",1
+        }
+    }
+
+
+    Model: 2000, "Model::root", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",0,0,0
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2001, "Model::Hips", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",0,78.02829,0.364489
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2002, "Model::LeftUpLeg", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",7.011051,-3.621759,-0.332539
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2003, "Model::LeftLeg", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",-0.000001,-30.504115,-0.638357
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2004, "Model::LeftFoot", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",0,-35.178647,-2.114939
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2005, "Model::LeftToeBase", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",0,-5.465191,9.593747
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2006, "Model::RightUpLeg", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",-7.011051,-3.621759,-0.332539
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2007, "Model::RightLeg", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",0.000001,-30.504115,-0.638357
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2008, "Model::RightFoot", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",0,-35.178647,-2.114939
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2009, "Model::RightToeBase", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",0,-5.465191,9.593747
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2010, "Model::Spine", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",0,4.686361,1.134627
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2011, "Model::Spine1", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",0,3.363941,0.081021
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2012, "Model::Spine2", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",0,3.363941,0.081021
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2013, "Model::Spine3", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",0,3.363941,0.081021
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2014, "Model::Spine4", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",0,3.259526,-0.443763
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2015, "Model::Spine5", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",0,3.259526,-0.443763
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2016, "Model::Spine6", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",0,3.259526,-0.443763
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2017, "Model::LeftShoulder", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",2.035033,9.65549,-2.737952
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2018, "Model::LeftArm", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",6.136274,-0.877869,-0.000005
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2019, "Model::LeftForeArm", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",18.873467,-0.000025,0
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2020, "Model::LeftHand", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",17.82251,0.000214,0.001246
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2021, "Model::Neck", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",0,12.085851,-3.50422
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2022, "Model::Head", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",0,6.482754,0.815971
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2023, "Model::RightShoulder", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",-2.035033,9.65549,-2.737952
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2024, "Model::RightArm", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",-6.136274,-0.877869,-0.000005
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2025, "Model::RightForeArm", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",-18.873467,-0.000025,0
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2026, "Model::RightHand", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",-17.82251,0.000214,0.001246
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2027, "Model::LeftToeBase_End", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",0,0,0
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2028, "Model::RightToeBase_End", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",0,0,0
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2029, "Model::LeftThumb1", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",0.308543,-0.881028,1.405239
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2030, "Model::LeftThumb2", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",3.097184,-0.18154,2.663978
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2031, "Model::LeftThumb3", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",1.975588,-0.0854,1.553707
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2032, "Model::LeftThumb4", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",1.975588,-0.0854,1.553707
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2033, "Model::LeftIndex1", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",5.733374,0.64969,1.730368
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2034, "Model::LeftIndex2", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",2.9123,0,-0.056886
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2035, "Model::LeftIndex3", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",1.791325,-0.05205,-0.069456
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2036, "Model::LeftIndex4", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",1.791325,-0.05205,-0.069456
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2037, "Model::LeftMiddle1", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",5.811468,0.64969,0.180193
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2038, "Model::LeftMiddle2", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",3.244573,0,0.000001
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2039, "Model::LeftMiddle3", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",2.001631,0,0
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2040, "Model::LeftMiddle4", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",2.001631,0,0
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2041, "Model::LeftRing1", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",5.745277,0.64969,-1.196151
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2042, "Model::LeftRing2", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",3.009754,0,0
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2043, "Model::LeftRing3", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",1.736921,0,0
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2044, "Model::LeftRing4", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",1.736921,0,0
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2045, "Model::LeftLittle1", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",5.349699,0.64969,-2.568311
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2046, "Model::LeftLittle2", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",2.753007,0,0
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2047, "Model::LeftLittle3", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",1.58667,0,-0.000001
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2048, "Model::LeftLittle4", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",1.58667,0,-0.000001
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2049, "Model::RightThumb1", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",-0.308543,-0.881028,1.405239
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2050, "Model::RightThumb2", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",-3.097184,-0.18154,2.663978
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2051, "Model::RightThumb3", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",-1.975588,-0.0854,1.553707
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2052, "Model::RightThumb4", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",-1.975588,-0.0854,1.553707
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2053, "Model::RightIndex1", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",-5.733374,0.64969,1.730368
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2054, "Model::RightIndex2", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",-2.9123,0,-0.056886
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2055, "Model::RightIndex3", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",-1.791325,-0.05205,-0.069456
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2056, "Model::RightIndex4", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",-1.791325,-0.05205,-0.069456
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2057, "Model::RightMiddle1", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",-5.811468,0.64969,0.180193
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2058, "Model::RightMiddle2", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",-3.244573,0,0.000001
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2059, "Model::RightMiddle3", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",-2.001631,0,0
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2060, "Model::RightMiddle4", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",-2.001631,0,0
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2061, "Model::RightRing1", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",-5.745277,0.64969,-1.196151
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2062, "Model::RightRing2", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",-3.009754,0,0
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2063, "Model::RightRing3", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",-1.736921,0,0
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2064, "Model::RightRing4", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",-1.736921,0,0
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2065, "Model::RightLittle1", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",-5.349699,0.64969,-2.568311
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2066, "Model::RightLittle2", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",-2.753007,0,0
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2067, "Model::RightLittle3", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",-1.58667,0,-0.000001
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2068, "Model::RightLittle4", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",-1.58667,0,-0.000001
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2069, "Model::LeftHand_End", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",0,0,0
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2070, "Model::RightHand_End", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",0,0,0
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Model: 2071, "Model::Head_End", "LimbNode" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",0,0,0
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+            P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+            P: "RotationActive", "bool", "", "",1
+            P: "InheritType", "enum", "", "",1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+    Geometry: 2073, "Geometry::SimpleCharacterMesh", "Mesh" {
+        Vertices: *1560 {
+            a: 0.0189509720208076,78.02829,0.764039823625064,-0.183214564126485,77.6728228320307,0.373178993545912,-0.0189509720208076,78.02829,-0.0350618236250635,0.183214564126485,78.3837571679693,0.355799006454088,7.03000197202081,74.406531,0.431500823625064,6.82783643587352,74.0510638320307,0.0406399935459116,6.99210002797919,74.406531,-0.367600823625063,7.19426556412648,74.7619981679693,0.0232600064540884,7.011051,74.3981620666122,0.431862441609349,6.611051,74.4065310131072,0.0319500002742942,7.011051,74.4148999333878,-0.367962441609349,7.411051,74.4065309868928,0.0319499997257058,7.01105,43.8940470666122,-0.206494558390651,6.61105,43.9024160131072,-0.606406999725706,7.01105,43.9107849333878,-1.00631944160935,7.41105,43.9024159868928,-0.606407000274294,7.01105,43.8784113564843,-0.207127928309932,6.61105,43.902416,-0.606407,7.01105,43.9264206435157,-1.00568607169007,7.41105,43.902416,-0.606407,7.01105,8.69976435648426,-2.32206692830993,6.61105,8.723769,-2.721346,7.01105,8.74777364351575,-3.12062507169007,7.41105,8.723769,-2.721346,6.61105,8.723769,-2.721346,7.01105,8.37620752990034,-2.91933848597399,7.41105,8.723769,-2.721346,7.01105,9.07133047009967,-2.52335351402601,6.61105,3.258578,6.872401,7.01105,2.91101652990034,6.67440851402601,7.41105,3.258578,6.872401,7.01105,3.60613947009967,7.07039348597399,0.0189509720208076,78.02829,-0.0350618236250635,0.183214564126485,77.6728228320307,0.373178993545912,-0.0189509720208076,78.02829,0.764039823625064,-0.183214564126485,78.3837571679693,0.355799006454088,-6.99210002797919,74.406531,-0.367600823625063,-6.82783643587352,74.0510638320307,0.0406399935459116,-7.03000197202081,74.406531,0.431500823625064,-7.19426556412648,74.7619981679693,0.0232600064540884,-7.011051,74.3981620666122,0.431862441609349,-7.411051,74.4065309868928,0.0319499997257058,-7.011051,74.4148999333878,-0.367962441609349,-6.611051,74.4065310131072,0.0319500002742942,-7.01105,43.8940470666122,-0.206494558390651,-7.41105,43.9024159868928,-0.606407000274294,-7.01105,43.9107849333878,-1.00631944160935,-6.61105,43.9024160131072,-0.606406999725706,-7.01105,43.8784113564843,-0.207127928309932,-7.41105,43.902416,-0.606407,-7.01105,43.9264206435157,-1.00568607169007,-6.61105,43.902416,-0.606407,-7.01105,8.69976435648426,-2.32206692830993,-7.41105,8.723769,-2.721346,-7.01105,8.74777364351575,-3.12062507169007,-6.61105,8.723769,-2.721346,-7.41105,8.723769,-2.721346,-7.01105,8.37620752990034,-2.91933848597399,-6.61105,8.723769,-2.721346,-7.01105,9.07133047009967,-2.52335351402601,-7.41105,3.258578,6.872401,-7.01105,2.91101652990034,6.67440851402601,-6.61105,3.258578,6.872401,-7.01105,3.60613947009967,7.07039348597399,0,78.1224155710928,-0.0242787672678906,-0.4,78.02829,0.364489,0,77.9341644289072,0.753256767267891,0.4,78.02829,0.364489,0,82.8087765710928,1.11034823273211,-0.4,82.714651,1.499116,0,82.6205254289072,1.88788376726789,0.4,82.714651,1.499116,0,82.7242822640818,1.0992319683706,-0.4,82.714651,1.499116,0,82.7050197359182,1.8990000316294,0.4,82.714651,1.499116,0,86.0882232640818,1.1802529683706,-0.4,86.078592,1.580137,0,86.0689607359182,1.9800210316294,0.4,86.078592,1.580137,0,86.0882232640818,1.1802529683706,-0.4,86.078592,1.580137,0,86.0689607359182,1.9800210316294,0.4,86.078592,1.580137,0,89.4521642640818,1.2612739683706,-0.4,89.442533,1.661158,0,89.4329017359182,2.0610420316294,0.4,89.442533,1.661158,0,89.4521642640818,1.2612739683706,-0.4,89.442533,1.661158,0,89.4329017359182,2.0610420316294,0.4,89.442533,1.661158,0,92.8161052640818,1.3422949683706,-0.4,92.806474,1.742179,0,92.7968427359182,2.1420630316294,0.4,92.806474,1.742179,0,92.7525144094312,1.34583525703734,-0.4,92.806474,1.742179,0,92.8604335905688,2.13852274296266,0.4,92.806474,1.742179,0,96.0120404094312,0.902072257037344,-0.4,96.066,1.298416,0,96.1199595905688,1.69475974296266,0.4,96.066,1.298416,0,96.0120404094312,0.902072257037344,-0.4,96.066,1.298416,0,96.1199595905688,1.69475974296266,0.4,96.066,1.298416,0,99.2715664094312,0.458309257037344,-0.4,99.325526,0.854653,0,99.3794855905688,1.25099674296266,0.4,99.325526,0.854653,0,99.2715664094312,0.458309257037344,-0.4,99.325526,0.854653,0,99.3794855905688,1.25099674296266,0.4,99.325526,0.854653,0,102.531092409431,0.0145462570373436,-0.4,102.585052,0.41089,0,102.639011590569,0.807233742962656,0.4,102.585052,0.41089,0,102.475928705952,0.0260626274078151,-0.392022074737342,102.66152701822,0.389204417073996,0,102.694175294048,0.795717372592185,0.392022074737342,102.50857698178,0.432575582926004,2.035033,112.131418705952,-2.71188937259218,1.64301092526266,112.31701701822,-2.348747582926,2.035033,112.349665294048,-1.94223462740781,2.42705507473734,112.16406698178,-2.305376417074,2.03503332593069,112.240542,-1.92706200000013,1.97838487745304,111.844573579274,-2.3270619538416,2.03503267406931,112.240542,-2.72706199999987,2.09168112254696,112.636510420726,-2.3270620461584,8.17130732593069,111.362673,-1.92706700000013,8.11465887745304,110.966704579274,-2.3270669538416,8.17130667406931,111.362673,-2.72706699999987,8.22795512254696,111.758641420726,-2.3270670461584,8.171307,111.362673,-1.927067,8.17130647015564,110.962673,-2.327067,8.171307,111.362673,-2.727067,8.17130752984436,111.762673,-2.327067,27.044774,111.362648,-1.927067,27.0447734701556,110.962648,-2.327067,27.044774,111.362648,-2.727067,27.0447745298444,111.762648,-2.327067,27.0447460353643,111.362648,-1.92706700097753,27.0447788029149,110.962648000029,-2.32706699966422,27.0448019646357,111.362648,-2.72706699902247,27.0447691970851,111.762647999971,-2.32706700033578,44.8672560353643,111.362862,-1.92582100097753,44.8672888029149,110.962862000029,-2.32582099966422,44.8673119646357,111.362862,-2.72582099902247,44.8672791970851,111.762861999971,-2.32582100033578,0,102.473662064505,0.0267125901090779,-0.4,102.585052,0.41089,0,102.696441935495,0.795067409890922,0.4,102.585052,0.41089,0,114.559513064505,-3.47750740989092,-0.4,114.670903,-3.09333,0,114.782292935495,-2.70915259010908,0.4,114.670903,-3.09333,0,114.720856041047,-3.49019861010939,-0.4,114.670903,-3.09333,0,114.620949958953,-2.69646138989061,0.4,114.670903,-3.09333,0,121.203610041047,-2.67422761010939,-0.4,121.153657,-2.277359,0,121.103703958953,-1.88049038989061,0.4,121.153657,-2.277359,0,102.475928705952,0.0260626274078151,-0.392022074737342,102.50857698178,0.432575582926004,0,102.694175294048,0.795717372592185,0.392022074737342,102.66152701822,0.389204417073996,-2.035033,112.131418705952,-2.71188937259218,-2.42705507473734,112.16406698178,-2.305376417074,-2.035033,112.349665294048,-1.94223462740781,-1.64301092526266,112.31701701822,-2.348747582926,-2.03503267406931,112.240542,-2.72706199999987,-1.97838487745304,111.844573579274,-2.3270619538416,-2.03503332593069,112.240542,-1.92706200000013,-2.09168112254696,112.636510420726,-2.3270620461584,-8.17130667406931,111.362673,-2.72706699999987,-8.11465887745304,110.966704579274,-2.3270669538416,-8.17130732593069,111.362673,-1.92706700000013,-8.22795512254696,111.758641420726,-2.3270670461584,-8.171307,111.362673,-2.727067,-8.17130647015564,110.962673,-2.327067,-8.171307,111.362673,-1.927067,-8.17130752984436,111.762673,-2.327067,-27.044774,111.362648,-2.727067,-27.0447734701556,110.962648,-2.327067,-27.044774,111.362648,-1.927067,-27.0447745298444,111.762648,-2.327067,-27.0448019646357,111.362648,-2.72706699902247,-27.0447788029149,110.962648000029,-2.32706699966422,-27.0447460353643,111.362648,-1.92706700097753,-27.0447691970851,111.762647999971,-2.32706700033578,-44.8673119646357,111.362862,-2.72582099902247,-44.8672888029149,110.962862000029,-2.32582099966422,-44.8672560353643,111.362862,-1.92582100097753,-44.8672791970851,111.762861999971,-2.32582100033578,44.4765906826364,111.362862,-2.24003794941622,44.8224852723337,111.021740826896,-2.52985388769165,45.2579773173636,111.362862,-2.41160405058378,44.9120827276663,111.703983173104,-2.12178811230835,44.7851336826364,110.481834,-0.834798949416217,45.1310282723337,110.140712826896,-1.12461488769165,45.5665203173636,110.481834,-1.00636505058378,45.2206257276663,110.822955173104,-0.71654911230835,44.9149887927726,110.481834,-0.617327272666083,45.1623643018159,110.082228360305,-0.932161658096867,45.4366652072275,110.481834,-1.22383672733392,45.1892896981841,110.881439639695,-0.909002341903132,48.0121727927726,110.300294,2.04665072733392,48.2595483018159,109.900688360305,1.73181634190313,48.5338492072275,110.300294,1.44014127266608,48.2864736981841,110.699899639695,1.75497565809687,48.0257388086673,110.300294,2.05781047707366,48.2623338336459,109.900524707762,1.7349989110804,48.5202831913328,110.300294,1.42898152292634,48.2836881663541,110.700063292238,1.7517930889196,50.0013268086673,110.214894,3.61151747707366,50.2379218336459,109.815124707762,3.2887059110804,50.4958711913328,110.214894,2.98268852292634,50.2592761663541,110.614663292238,3.3055000889196,50.0013268086673,110.214894,3.61151747707366,50.2379218336459,109.815124707762,3.2887059110804,50.4958711913328,110.214894,2.98268852292634,50.2592761663541,110.614663292238,3.3055000889196,51.9769148086673,110.129494,5.16522447707366,52.2135098336459,109.729724707762,4.8424129110804,52.4714591913328,110.129494,4.53639552292634,52.2348641663541,110.529263292238,4.8592070889196,44.7517104368624,111.362862,-1.94288138138673,44.9085845538903,110.965195187337,-2.31335623547668,44.9828575631376,111.362862,-2.70876061861327,44.8259834461097,111.760528812663,-2.33828576452332,50.4850844368624,112.012552,-0.212513381386733,50.6419585538903,111.614885187337,-0.58298823547668,50.7162315631376,112.012552,-0.978392618613266,50.5593574461097,112.410218812663,-0.607917764523319,50.6084697159633,112.012552,-0.195529285907288,50.600658,111.612552,-0.595453,50.5928462840367,112.012552,-0.995376714092711,50.600658,112.412552,-0.595453,53.5207697159633,112.012552,-0.252415285907288,53.512958,111.612552,-0.652339,53.5051462840367,112.012552,-1.05226271409271,53.512958,112.412552,-0.652339,53.5284557682273,112.012552,-0.252639338779261,53.5013576542813,111.6127204984,-0.651889213605998,53.4974602317727,112.012552,-1.05203866122074,53.5245583457187,112.4123835016,-0.652788786394001,55.3197807682273,111.960502,-0.322095338779261,55.2926826542814,111.5606704984,-0.721345213605998,55.2887852317727,111.960502,-1.12149466122074,55.3158833457187,112.3603335016,-0.722244786394001,55.3197807682273,111.960502,-0.322095338779261,55.2926826542814,111.5606704984,-0.721345213605998,55.2887852317727,111.960502,-1.12149466122074,55.3158833457187,112.3603335016,-0.722244786394001,57.1111057682273,111.908452,-0.391551338779261,57.0840076542814,111.5086204984,-0.790801213605998,57.0801102317727,111.908452,-1.19095066122074,57.1072083457187,112.3082835016,-0.791700786394001,44.8548873770724,111.362862,-1.92601314147294,44.9116825185474,110.965336055675,-2.32444435949323,44.8796806229276,111.362862,-2.72562885852706,44.8228854814526,111.760387944325,-2.32719764050677,50.6663553770724,112.012552,-1.74582014147294,50.7231505185474,111.615026055675,-2.14425135949323,50.6911486229276,112.012552,-2.54543585852706,50.6343534814526,112.410077944325,-2.14700464050677,50.6787518767172,112.012552,-1.74562800000002,50.678752,111.612552,-2.145628,50.6787521232828,112.012552,-2.54562799999998,50.678752,112.412552,-2.145628,53.9233248767172,112.012552,-1.74562700000002,53.923325,111.612552,-2.145627,53.9233251232828,112.012552,-2.54562699999998,53.923325,112.412552,-2.145627,53.923325,112.012552,-1.745627,53.923325,111.612552,-2.145627,53.923325,112.012552,-2.545627,53.923325,112.412552,-2.145627,55.924956,112.012552,-1.745627,55.924956,111.612552,-2.145627,55.924956,112.012552,-2.545627,55.924956,112.412552,-2.145627,55.924956,112.012552,-1.745627,55.924956,111.612552,-2.145627,55.924956,112.012552,-2.545627,55.924956,112.412552,-2.145627,57.926587,112.012552,-1.745627,57.926587,111.612552,-2.145627,57.926587,112.012552,-2.545627,57.926587,112.412552,-2.145627,44.948814635453,111.362862,-1.93421819678911,44.9103745008686,110.965290969784,-2.33479232474282,44.785753364547,111.362862,-2.71742380321089,44.8241934991314,111.760433030216,-2.31684967525718,50.694091635453,112.012552,-3.13036919678911,50.6556515008686,111.614980969784,-3.53094332474282,50.531030364547,112.012552,-3.91357480321089,50.5694704991314,112.410123030216,-3.51300067525718,50.612561,112.012552,-3.121972,50.612561,111.612552,-3.521972,50.612561,112.012552,-3.921972,50.612561,112.412552,-3.521972,53.622315,112.012552,-3.121972,53.622315,111.612552,-3.521972,53.622315,112.012552,-3.921972,53.622315,112.412552,-3.521972,53.622315,112.012552,-3.121972,53.622315,111.612552,-3.521972,53.622315,112.012552,-3.921972,53.622315,112.412552,-3.521972,55.359236,112.012552,-3.121972,55.359236,111.612552,-3.521972,55.359236,112.012552,-3.921972,55.359236,112.412552,-3.521972,55.359236,112.012552,-3.121972,55.359236,111.612552,-3.521972,55.359236,112.012552,-3.921972,55.359236,112.412552,-3.521972,57.096157,112.012552,-3.121972,57.096157,111.612552,-3.521972,57.096157,112.012552,-3.921972,57.096157,112.412552,-3.521972,45.0404013792334,111.362862,-1.96522375513066,44.9065281001005,110.965237886276,-2.34466150933952,44.6941666207666,111.362862,-2.68641824486933,44.8280398998995,111.760486113724,-2.30698049066048,50.3901003792334,112.012552,-4.53353475513066,50.2562271001005,111.614927886276,-4.91297250933952,50.0438656207666,112.012552,-5.25472924486933,50.1777388998995,112.410176113724,-4.87529149066048,50.216983,112.012552,-4.494132,50.216983,111.612552,-4.894132,50.216983,112.012552,-5.294132,50.216983,112.412552,-4.894132,52.96999,112.012552,-4.494132,52.96999,111.612552,-4.894132,52.96999,112.012552,-5.294132,52.96999,112.412552,-4.894132,52.9699902521003,112.012552,-4.49413200000008,52.96999,111.612552,-4.894132,52.9699897478997,112.012552,-5.29413199999992,52.96999,112.412552,-4.894132,54.5566602521003,112.012552,-4.49413300000008,54.55666,111.612552,-4.894133,54.5566597478997,112.012552,-5.29413299999992,54.55666,112.412552,-4.894133,54.5566602521003,112.012552,-4.49413300000008,54.55666,111.612552,-4.894133,54.5566597478997,112.012552,-5.29413299999992,54.55666,112.412552,-4.894133,56.1433302521003,112.012552,-4.49413400000008,56.14333,111.612552,-4.894134,56.1433297478997,112.012552,-5.29413399999992,56.14333,112.412552,-4.894134,-45.2579773173636,111.362862,-2.41160405058378,-44.8224852723337,111.021740826896,-2.52985388769165,-44.4765906826364,111.362862,-2.24003794941622,-44.9120827276663,111.703983173104,-2.12178811230835,-45.5665203173636,110.481834,-1.00636505058378,-45.1310282723337,110.140712826896,-1.12461488769165,-44.7851336826364,110.481834,-0.834798949416217,-45.2206257276663,110.822955173104,-0.71654911230835,-45.4366652072275,110.481834,-1.22383672733392,-45.1623643018159,110.082228360305,-0.932161658096867,-44.9149887927726,110.481834,-0.617327272666083,-45.1892896981841,110.881439639695,-0.909002341903132,-48.5338492072275,110.300294,1.44014127266608,-48.2595483018159,109.900688360305,1.73181634190313,-48.0121727927726,110.300294,2.04665072733392,-48.2864736981841,110.699899639695,1.75497565809687,-48.5202831913328,110.300294,1.42898152292634,-48.2623338336459,109.900524707762,1.7349989110804,-48.0257388086673,110.300294,2.05781047707366,-48.2836881663541,110.700063292238,1.7517930889196,-50.4958711913328,110.214894,2.98268852292634,-50.2379218336459,109.815124707762,3.2887059110804,-50.0013268086673,110.214894,3.61151747707366,-50.2592761663541,110.614663292238,3.3055000889196,-50.4958711913328,110.214894,2.98268852292634,-50.2379218336459,109.815124707762,3.2887059110804,-50.0013268086673,110.214894,3.61151747707366,-50.2592761663541,110.614663292238,3.3055000889196,-52.4714591913328,110.129494,4.53639552292634,-52.2135098336459,109.729724707762,4.8424129110804,-51.9769148086673,110.129494,5.16522447707366,-52.2348641663541,110.529263292238,4.8592070889196,-44.9828575631376,111.362862,-2.70876061861327,-44.9085845538903,110.965195187337,-2.31335623547668,-44.7517104368624,111.362862,-1.94288138138673,-44.8259834461097,111.760528812663,-2.33828576452332,-50.7162315631376,112.012552,-0.978392618613266,-50.6419585538903,111.614885187337,-0.58298823547668,-50.4850844368624,112.012552,-0.212513381386733,-50.5593574461097,112.410218812663,-0.607917764523319,-50.5928462840367,112.012552,-0.995376714092711,-50.600658,111.612552,-0.595453,-50.6084697159633,112.012552,-0.195529285907288,-50.600658,112.412552,-0.595453,-53.5051462840367,112.012552,-1.05226271409271,-53.512958,111.612552,-0.652339,-53.5207697159633,112.012552,-0.252415285907288,-53.512958,112.412552,-0.652339,-53.4974602317727,112.012552,-1.05203866122074,-53.5013576542813,111.6127204984,-0.651889213605998,-53.5284557682273,112.012552,-0.252639338779261,-53.5245583457187,112.4123835016,-0.652788786394001,-55.2887852317727,111.960502,-1.12149466122074,-55.2926826542814,111.5606704984,-0.721345213605998,-55.3197807682273,111.960502,-0.322095338779261,-55.3158833457187,112.3603335016,-0.722244786394001,-55.2887852317727,111.960502,-1.12149466122074,-55.2926826542814,111.5606704984,-0.721345213605998,-55.3197807682273,111.960502,-0.322095338779261,-55.3158833457187,112.3603335016,-0.722244786394001,-57.0801102317727,111.908452,-1.19095066122074,-57.0840076542814,111.5086204984,-0.790801213605998,-57.1111057682273,111.908452,-0.391551338779261,-57.1072083457187,112.3082835016,-0.791700786394001,-44.8796806229276,111.362862,-2.72562885852706,-44.9116825185474,110.965336055675,-2.32444435949323,-44.8548873770724,111.362862,-1.92601314147294,-44.8228854814526,111.760387944325,-2.32719764050677,-50.6911486229276,112.012552,-2.54543585852706,-50.7231505185474,111.615026055675,-2.14425135949323,-50.6663553770724,112.012552,-1.74582014147294,-50.6343534814526,112.410077944325,-2.14700464050677,-50.6787521232828,112.012552,-2.54562799999998,-50.678752,111.612552,-2.145628,-50.6787518767172,112.012552,-1.74562800000002,-50.678752,112.412552,-2.145628,-53.9233251232828,112.012552,-2.54562699999998,-53.923325,111.612552,-2.145627,-53.9233248767172,112.012552,-1.74562700000002,-53.923325,112.412552,-2.145627,-53.923325,112.012552,-2.545627,-53.923325,111.612552,-2.145627,-53.923325,112.012552,-1.745627,-53.923325,112.412552,-2.145627,-55.924956,112.012552,-2.545627,-55.924956,111.612552,-2.145627,-55.924956,112.012552,-1.745627,-55.924956,112.412552,-2.145627,-55.924956,112.012552,-2.545627,-55.924956,111.612552,-2.145627,-55.924956,112.012552,-1.745627,-55.924956,112.412552,-2.145627,-57.926587,112.012552,-2.545627,-57.926587,111.612552,-2.145627,-57.926587,112.012552,-1.745627,-57.926587,112.412552,-2.145627,-44.785753364547,111.362862,-2.71742380321089,-44.9103745008686,110.965290969784,-2.33479232474282,-44.948814635453,111.362862,-1.93421819678911,-44.8241934991314,111.760433030216,-2.31684967525718,-50.531030364547,112.012552,-3.91357480321089,-50.6556515008686,111.614980969784,-3.53094332474282,-50.694091635453,112.012552,-3.13036919678911,-50.5694704991314,112.410123030216,-3.51300067525718,-50.612561,112.012552,-3.921972,-50.612561,111.612552,-3.521972,-50.612561,112.012552,-3.121972,-50.612561,112.412552,-3.521972,-53.622315,112.012552,-3.921972,-53.622315,111.612552,-3.521972,-53.622315,112.012552,-3.121972,-53.622315,112.412552,-3.521972,-53.622315,112.012552,-3.921972,-53.622315,111.612552,-3.521972,-53.622315,112.012552,-3.121972,-53.622315,112.412552,-3.521972,-55.359236,112.012552,-3.921972,-55.359236,111.612552,-3.521972,-55.359236,112.012552,-3.121972,-55.359236,112.412552,-3.521972,-55.359236,112.012552,-3.921972,-55.359236,111.612552,-3.521972,-55.359236,112.012552,-3.121972,-55.359236,112.412552,-3.521972,-57.096157,112.012552,-3.921972,-57.096157,111.612552,-3.521972,-57.096157,112.012552,-3.121972,-57.096157,112.412552,-3.521972,-44.6941666207666,111.362862,-2.68641824486933,-44.9065281001005,110.965237886276,-2.34466150933952,-45.0404013792334,111.362862,-1.96522375513066,-44.8280398998995,111.760486113724,-2.30698049066048,-50.0438656207666,112.012552,-5.25472924486933,-50.2562271001005,111.614927886276,-4.91297250933952,-50.3901003792334,112.012552,-4.53353475513066,-50.1777388998995,112.410176113724,-4.87529149066048,-50.216983,112.012552,-5.294132,-50.216983,111.612552,-4.894132,-50.216983,112.012552,-4.494132,-50.216983,112.412552,-4.894132,-52.96999,112.012552,-5.294132,-52.96999,111.612552,-4.894132,-52.96999,112.012552,-4.494132,-52.96999,112.412552,-4.894132,-52.9699897478997,112.012552,-5.29413199999992,-52.96999,111.612552,-4.894132,-52.9699902521003,112.012552,-4.49413200000008,-52.96999,112.412552,-4.894132,-54.5566597478997,112.012552,-5.29413299999992,-54.55666,111.612552,-4.894133,-54.5566602521003,112.012552,-4.49413300000008,-54.55666,112.412552,-4.894133,-54.5566597478997,112.012552,-5.29413299999992,-54.55666,111.612552,-4.894133,-54.5566602521003,112.012552,-4.49413300000008,-54.55666,112.412552,-4.894133,-56.1433297478997,112.012552,-5.29413399999992,-56.14333,111.612552,-4.894134,-56.1433302521003,112.012552,-4.49413400000008,-56.14333,112.412552,-4.894134
+        }
+        PolygonVertexIndex: *1560 {
+            a: 0,4,5,-2,1,5,6,-3,2,6,7,-4,3,7,4,-1,0,1,2,-4,4,7,6,-6,8,12,13,-10,9,13,14,-11,10,14,15,-12,11,15,12,-9,8,9,10,-12,12,15,14,-14,16,20,21,-18,17,21,22,-19,18,22,23,-20,19,23,20,-17,16,17,18,-20,20,23,22,-22,24,28,29,-26,25,29,30,-27,26,30,31,-28,27,31,28,-25,24,25,26,-28,28,31,30,-30,32,36,37,-34,33,37,38,-35,34,38,39,-36,35,39,36,-33,32,33,34,-36,36,39,38,-38,40,44,45,-42,41,45,46,-43,42,46,47,-44,43,47,44,-41,40,41,42,-44,44,47,46,-46,48,52,53,-50,49,53,54,-51,50,54,55,-52,51,55,52,-49,48,49,50,-52,52,55,54,-54,56,60,61,-58,57,61,62,-59,58,62,63,-60,59,63,60,-57,56,57,58,-60,60,63,62,-62,64,68,69,-66,65,69,70,-67,66,70,71,-68,67,71,68,-65,64,65,66,-68,68,71,70,-70,72,76,77,-74,73,77,78,-75,74,78,79,-76,75,79,76,-73,72,73,74,-76,76,79,78,-78,80,84,85,-82,81,85,86,-83,82,86,87,-84,83,87,84,-81,80,81,82,-84,84,87,86,-86,88,92,93,-90,89,93,94,-91,90,94,95,-92,91,95,92,-89,88,89,90,-92,92,95,94,-94,96,100,101,-98,97,101,102,-99,98,102,103,-100,99,103,100,-97,96,97,98,-100,100,103,102,-102,104,108,109,-106,105,109,110,-107,106,110,111,-108,107,111,108,-105,104,105,106,-108,108,111,110,-110,112,116,117,-114,113,117,118,-115,114,118,119,-116,115,119,116,-113,112,113,114,-116,116,119,118,-118,120,124,125,-122,121,125,126,-123,122,126,127,-124,123,127,124,-121,120,121,122,-124,124,127,126,-126,128,132,133,-130,129,133,134,-131,130,134,135,-132,131,135,132,-129,128,129,130,-132,132,135,134,-134,136,140,141,-138,137,141,142,-139,138,142,143,-140,139,143,140,-137,136,137,138,-140,140,143,142,-142,144,148,149,-146,145,149,150,-147,146,150,151,-148,147,151,148,-145,144,145,146,-148,148,151,150,-150,152,156,157,-154,153,157,158,-155,154,158,159,-156,155,159,156,-153,152,153,154,-156,156,159,158,-158,160,164,165,-162,161,165,166,-163,162,166,167,-164,163,167,164,-161,160,161,162,-164,164,167,166,-166,168,172,173,-170,169,173,174,-171,170,174,175,-172,171,175,172,-169,168,169,170,-172,172,175,174,-174,176,180,181,-178,177,181,182,-179,178,182,183,-180,179,183,180,-177,176,177,178,-180,180,183,182,-182,184,188,189,-186,185,189,190,-187,186,190,191,-188,187,191,188,-185,184,185,186,-188,188,191,190,-190,192,196,197,-194,193,197,198,-195,194,198,199,-196,195,199,196,-193,192,193,194,-196,196,199,198,-198,200,204,205,-202,201,205,206,-203,202,206,207,-204,203,207,204,-201,200,201,202,-204,204,207,206,-206,208,212,213,-210,209,213,214,-211,210,214,215,-212,211,215,212,-209,208,209,210,-212,212,215,214,-214,216,220,221,-218,217,221,222,-219,218,222,223,-220,219,223,220,-217,216,217,218,-220,220,223,222,-222,224,228,229,-226,225,229,230,-227,226,230,231,-228,227,231,228,-225,224,225,226,-228,228,231,230,-230,232,236,237,-234,233,237,238,-235,234,238,239,-236,235,239,236,-233,232,233,234,-236,236,239,238,-238,240,244,245,-242,241,245,246,-243,242,246,247,-244,243,247,244,-241,240,241,242,-244,244,247,246,-246,248,252,253,-250,249,253,254,-251,250,254,255,-252,251,255,252,-249,248,249,250,-252,252,255,254,-254,256,260,261,-258,257,261,262,-259,258,262,263,-260,259,263,260,-257,256,257,258,-260,260,263,262,-262,264,268,269,-266,265,269,270,-267,266,270,271,-268,267,271,268,-265,264,265,266,-268,268,271,270,-270,272,276,277,-274,273,277,278,-275,274,278,279,-276,275,279,276,-273,272,273,274,-276,276,279,278,-278,280,284,285,-282,281,285,286,-283,282,286,287,-284,283,287,284,-281,280,281,282,-284,284,287,286,-286,288,292,293,-290,289,293,294,-291,290,294,295,-292,291,295,292,-289,288,289,290,-292,292,295,294,-294,296,300,301,-298,297,301,302,-299,298,302,303,-300,299,303,300,-297,296,297,298,-300,300,303,302,-302,304,308,309,-306,305,309,310,-307,306,310,311,-308,307,311,308,-305,304,305,306,-308,308,311,310,-310,312,316,317,-314,313,317,318,-315,314,318,319,-316,315,319,316,-313,312,313,314,-316,316,319,318,-318,320,324,325,-322,321,325,326,-323,322,326,327,-324,323,327,324,-321,320,321,322,-324,324,327,326,-326,328,332,333,-330,329,333,334,-331,330,334,335,-332,331,335,332,-329,328,329,330,-332,332,335,334,-334,336,340,341,-338,337,341,342,-339,338,342,343,-340,339,343,340,-337,336,337,338,-340,340,343,342,-342,344,348,349,-346,345,349,350,-347,346,350,351,-348,347,351,348,-345,344,345,346,-348,348,351,350,-350,352,356,357,-354,353,357,358,-355,354,358,359,-356,355,359,356,-353,352,353,354,-356,356,359,358,-358,360,364,365,-362,361,365,366,-363,362,366,367,-364,363,367,364,-361,360,361,362,-364,364,367,366,-366,368,372,373,-370,369,373,374,-371,370,374,375,-372,371,375,372,-369,368,369,370,-372,372,375,374,-374,376,380,381,-378,377,381,382,-379,378,382,383,-380,379,383,380,-377,376,377,378,-380,380,383,382,-382,384,388,389,-386,385,389,390,-387,386,390,391,-388,387,391,388,-385,384,385,386,-388,388,391,390,-390,392,396,397,-394,393,397,398,-395,394,398,399,-396,395,399,396,-393,392,393,394,-396,396,399,398,-398,400,404,405,-402,401,405,406,-403,402,406,407,-404,403,407,404,-401,400,401,402,-404,404,407,406,-406,408,412,413,-410,409,413,414,-411,410,414,415,-412,411,415,412,-409,408,409,410,-412,412,415,414,-414,416,420,421,-418,417,421,422,-419,418,422,423,-420,419,423,420,-417,416,417,418,-420,420,423,422,-422,424,428,429,-426,425,429,430,-427,426,430,431,-428,427,431,428,-425,424,425,426,-428,428,431,430,-430,432,436,437,-434,433,437,438,-435,434,438,439,-436,435,439,436,-433,432,433,434,-436,436,439,438,-438,440,444,445,-442,441,445,446,-443,442,446,447,-444,443,447,444,-441,440,441,442,-444,444,447,446,-446,448,452,453,-450,449,453,454,-451,450,454,455,-452,451,455,452,-449,448,449,450,-452,452,455,454,-454,456,460,461,-458,457,461,462,-459,458,462,463,-460,459,463,460,-457,456,457,458,-460,460,463,462,-462,464,468,469,-466,465,469,470,-467,466,470,471,-468,467,471,468,-465,464,465,466,-468,468,471,470,-470,472,476,477,-474,473,477,478,-475,474,478,479,-476,475,479,476,-473,472,473,474,-476,476,479,478,-478,480,484,485,-482,481,485,486,-483,482,486,487,-484,483,487,484,-481,480,481,482,-484,484,487,486,-486,488,492,493,-490,489,493,494,-491,490,494,495,-492,491,495,492,-489,488,489,490,-492,492,495,494,-494,496,500,501,-498,497,501,502,-499,498,502,503,-500,499,503,500,-497,496,497,498,-500,500,503,502,-502,504,508,509,-506,505,509,510,-507,506,510,511,-508,507,511,508,-505,504,505,506,-508,508,511,510,-510,512,516,517,-514,513,517,518,-515,514,518,519,-516,515,519,516,-513,512,513,514,-516,516,519,518,-518
+        }
+        GeometryVersion: 124
+    }
+
+
+    Model: 2072, "Model::SimpleCharacterMesh", "Mesh" {
+        Version: 232
+        Properties70:  {
+            P: "Lcl Translation", "Lcl Translation", "", "A",0,0,0
+            P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+            P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+        }
+        Shading: T
+        Culling: "CullingOff"
+    }
+
+
+}
+
+Connections:  {
+    C: "OO",1000,2000
+    C: "OO",1001,2001
+    C: "OO",1002,2002
+    C: "OO",1003,2003
+    C: "OO",1004,2004
+    C: "OO",1005,2005
+    C: "OO",1006,2006
+    C: "OO",1007,2007
+    C: "OO",1008,2008
+    C: "OO",1009,2009
+    C: "OO",1010,2010
+    C: "OO",1011,2011
+    C: "OO",1012,2012
+    C: "OO",1013,2013
+    C: "OO",1014,2014
+    C: "OO",1015,2015
+    C: "OO",1016,2016
+    C: "OO",1017,2017
+    C: "OO",1018,2018
+    C: "OO",1019,2019
+    C: "OO",1020,2020
+    C: "OO",1021,2021
+    C: "OO",1022,2022
+    C: "OO",1023,2023
+    C: "OO",1024,2024
+    C: "OO",1025,2025
+    C: "OO",1026,2026
+    C: "OO",1027,2027
+    C: "OO",1028,2028
+    C: "OO",1029,2029
+    C: "OO",1030,2030
+    C: "OO",1031,2031
+    C: "OO",1032,2032
+    C: "OO",1033,2033
+    C: "OO",1034,2034
+    C: "OO",1035,2035
+    C: "OO",1036,2036
+    C: "OO",1037,2037
+    C: "OO",1038,2038
+    C: "OO",1039,2039
+    C: "OO",1040,2040
+    C: "OO",1041,2041
+    C: "OO",1042,2042
+    C: "OO",1043,2043
+    C: "OO",1044,2044
+    C: "OO",1045,2045
+    C: "OO",1046,2046
+    C: "OO",1047,2047
+    C: "OO",1048,2048
+    C: "OO",1049,2049
+    C: "OO",1050,2050
+    C: "OO",1051,2051
+    C: "OO",1052,2052
+    C: "OO",1053,2053
+    C: "OO",1054,2054
+    C: "OO",1055,2055
+    C: "OO",1056,2056
+    C: "OO",1057,2057
+    C: "OO",1058,2058
+    C: "OO",1059,2059
+    C: "OO",1060,2060
+    C: "OO",1061,2061
+    C: "OO",1062,2062
+    C: "OO",1063,2063
+    C: "OO",1064,2064
+    C: "OO",1065,2065
+    C: "OO",1066,2066
+    C: "OO",1067,2067
+    C: "OO",1068,2068
+    C: "OO",1069,2069
+    C: "OO",1070,2070
+    C: "OO",1071,2071
+    C: "OO",2073,2072
+    C: "OO",2072,2000
+
+    C: "OO",2000,0
+    C: "OO",2001,2000
+    C: "OO",2002,2001
+    C: "OO",2003,2002
+    C: "OO",2004,2003
+    C: "OO",2005,2004
+    C: "OO",2006,2001
+    C: "OO",2007,2006
+    C: "OO",2008,2007
+    C: "OO",2009,2008
+    C: "OO",2010,2001
+    C: "OO",2011,2010
+    C: "OO",2012,2011
+    C: "OO",2013,2012
+    C: "OO",2014,2013
+    C: "OO",2015,2014
+    C: "OO",2016,2015
+    C: "OO",2017,2016
+    C: "OO",2018,2017
+    C: "OO",2019,2018
+    C: "OO",2020,2019
+    C: "OO",2021,2016
+    C: "OO",2022,2021
+    C: "OO",2023,2016
+    C: "OO",2024,2023
+    C: "OO",2025,2024
+    C: "OO",2026,2025
+    C: "OO",2027,2005
+    C: "OO",2028,2009
+    C: "OO",2029,2020
+    C: "OO",2030,2029
+    C: "OO",2031,2030
+    C: "OO",2032,2031
+    C: "OO",2033,2020
+    C: "OO",2034,2033
+    C: "OO",2035,2034
+    C: "OO",2036,2035
+    C: "OO",2037,2020
+    C: "OO",2038,2037
+    C: "OO",2039,2038
+    C: "OO",2040,2039
+    C: "OO",2041,2020
+    C: "OO",2042,2041
+    C: "OO",2043,2042
+    C: "OO",2044,2043
+    C: "OO",2045,2020
+    C: "OO",2046,2045
+    C: "OO",2047,2046
+    C: "OO",2048,2047
+    C: "OO",2049,2026
+    C: "OO",2050,2049
+    C: "OO",2051,2050
+    C: "OO",2052,2051
+    C: "OO",2053,2026
+    C: "OO",2054,2053
+    C: "OO",2055,2054
+    C: "OO",2056,2055
+    C: "OO",2057,2026
+    C: "OO",2058,2057
+    C: "OO",2059,2058
+    C: "OO",2060,2059
+    C: "OO",2061,2026
+    C: "OO",2062,2061
+    C: "OO",2063,2062
+    C: "OO",2064,2063
+    C: "OO",2065,2026
+    C: "OO",2066,2065
+    C: "OO",2067,2066
+    C: "OO",2068,2067
+    C: "OO",2069,2020
+    C: "OO",2070,2026
+    C: "OO",2071,2022
+}

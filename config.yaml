@@ -1,0 +1,42 @@
+# 既存の FBX ヘッダー値。新しい出力セクションは追加しません。
+creator: gen_fbx.py
+fbx_header_version: 1003
+fbx_version: 7400
+definitions_version: 100
+
+# GlobalSettings に書き込む軸設定。
+# 軸 ID: 0 = X, 1 = Y, 2 = Z。符号は -1 または 1。
+global_settings:
+  UpAxis: 1
+  UpAxisSign: 1
+  FrontAxis: 2
+  FrontAxisSign: 1
+  CoordAxis: 0
+  CoordAxisSign: 1
+  OriginalUpAxis: 1
+  OriginalUpAxisSign: 1
+  UnitScaleFactor: 1
+  OriginalUnitScaleFactor: 1
+
+# スケルトンの NodeAttribute の既定値。
+node_attribute:
+  size: 1
+
+# すべての LimbNode に適用する Model の既定値。
+model:
+  pre_rotation: [0, 0, 0]
+  post_rotation: [0, 0, 0]
+  scaling: [1, 1, 1]
+  rotation_active: 1
+  inherit_type: 1
+
+# 親子ボーン間をつなぐシンプルなメッシュ。
+# enabled を false にするとメッシュを出力しません。
+mesh:
+  enabled: true
+  radius: 0.4
+
+# オブジェクト ID の範囲は重複してはいけません。
+id_ranges:
+  node_attribute_start: 1000
+  model_start: 2000
